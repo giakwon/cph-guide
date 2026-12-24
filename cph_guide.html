@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A student-made Copenhagen field guide for future DIS students: honest tips, places, food, study spots, travel and funding resources.">
+<title>The Copenhagen Field Guide — A student's guide to DIS</title>
+<style>
+.hero-photo {
+  width: 100%;
+  min-height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.card {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+:root{
+  --navy:#172B49; --blue:#315D86; --red:#B84D48; --cream:#F7F4ED;
+  --paper:#FFFEFA; --sage:#DCE5DC; --ink:#243044; --muted:#687386;
+  --line:#E6E0D5; --shadow:0 14px 40px rgba(23,43,73,.09);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:var(--blue)} button{font:inherit}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(247,244,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:Georgia,serif;font-weight:700;letter-spacing:.03em;color:var(--navy);font-size:18px;text-decoration:none}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}
+.navlinks a{text-decoration:none;color:var(--muted);font-size:13px;font-weight:650}
+.navlinks a:hover{color:var(--red)}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}
+.eyebrow{color:var(--red);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+h1,h2,h3{color:var(--navy);line-height:1.12}
+h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,76px);font-weight:500;letter-spacing:-.045em;margin:13px 0 18px}
+h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,46px);font-weight:500;letter-spacing:-.03em;margin:0 0 12px}
+h3{font-size:18px;margin:0 0 7px}
+.lede{font-size:18px;color:#4F5C6E;max-width:590px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:11px 17px;border-radius:999px;text-decoration:none;font-weight:750;font-size:13px;border:1px solid var(--navy);color:white;background:var(--navy)}
+.btn.secondary{background:transparent;color:var(--navy)}
+.hero-photo{min-height:410px;border-radius:7px;background:linear-gradient(135deg,rgba(23,43,73,.12),rgba(184,77,72,.12));background-color:#D7DFE2;position:relative;box-shadow:var(--shadow)}
+.photo-note{position:absolute;bottom:18px;left:18px;background:var(--paper);padding:10px 14px;font-family:Georgia,serif;font-style:italic;color:var(--navy);font-size:14px}
+.photo-placeholder{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:25px;color:#53677B;font-size:13px;font-weight:650;pointer-events:none}
+.section{padding:66px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:27px}
+.section-head p{max-width:500px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 5px 18px rgba(23,43,73,.035)}
+.card-img{height:180px;background:#E3E8E6;display:grid;place-items:center;color:#627286;font-size:12px;text-align:center;padding:15px;background-size:cover;background-position:center}
+.card-img:has(img){padding:0;overflow:hidden;grid-template:100% / 100%}
+.break-row strong{text-align:right}
+.card-body{padding:18px}
+.card p{margin:7px 0;color:#586477;font-size:14px}
+.tag{display:inline-block;background:var(--sage);color:#344B43;padding:4px 8px;border-radius:3px;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:0 5px 7px 0}
+.small{font-size:12px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:24px;border-radius:8px}
+.panel.sage{background:var(--sage)}
+ul.clean{padding-left:19px;margin:10px 0}
+li{margin:7px 0}
+.callout{border-left:3px solid var(--red);padding:12px 16px;background:#F1EAE1;margin:18px 0;color:#465268}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+input,select{padding:11px 13px;border:1px solid #D8D2C8;border-radius:6px;background:var(--paper);color:var(--ink);min-width:180px}
+.filters button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px;color:var(--muted);cursor:pointer;font-size:12px;font-weight:700}
+.filters button.active{background:var(--navy);color:white;border-color:var(--navy)}
+.rec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.rec{background:var(--paper);border:1px solid var(--line);padding:17px;border-radius:7px}
+.rec-top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.rec h3{font-size:16px}
+.rec p{font-size:13px;color:var(--muted);margin:7px 0 0}
+details{background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:15px 17px;margin:10px 0}
+summary{cursor:pointer;color:var(--navy);font-weight:750}
+.checklist label{display:flex;gap:10px;align-items:start;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.checklist input{min-width:auto;margin-top:5px;accent-color:var(--red)}
+.progress{height:7px;background:#E8E3DA;border-radius:99px;overflow:hidden;margin:12px 0}
+.progress span{display:block;height:100%;width:0;background:var(--red);transition:width .2s}
+.beli{background:var(--navy);color:#F8F4EC;border-radius:9px;padding:28px}
+.beli h2,.beli h3{color:#fff}
+.beli p{color:#D8E0EA}
+.rank{display:flex;gap:15px;align-items:center;border-bottom:1px solid rgba(255,255,255,.18);padding:13px 0}
+.rank strong{font-family:Georgia,serif;font-size:24px;color:#E7B9A8}
+.rank span{font-size:14px}
+footer{padding:38px 0;background:var(--navy);color:#E7EAF0;margin-top:35px}
+footer a{color:#fff}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.disclaimer{font-size:12px;color:var(--muted);margin-top:22px}
+
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:15px}
+.rank-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid rgba(255,255,255,.16);border-radius:6px;background:rgba(255,255,255,.055)}
+.rank-name{font-size:14px;font-weight:700}.rank-number{font-family:Georgia,serif;color:#E7B9A8;font-size:13px;min-width:27px}.score{font-weight:800;color:#F2D6A5;font-variant-numeric:tabular-nums;white-space:nowrap}.rank-item.mention{background:rgba(255,255,255,.025)}
+.budget-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:start}.budget-fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.budget-fields label{font-size:12px;font-weight:700;color:var(--muted)}.budget-fields input{display:block;width:100%;min-width:0;margin-top:5px}.budget-result{background:var(--navy);color:#F8F4EC;padding:25px;border-radius:8px;position:sticky;top:90px}.budget-total{font-family:Georgia,serif;font-size:clamp(30px,4vw,44px);margin:10px 0}.budget-result p{color:#D8E0EA}.budget-breakdown{border-top:1px solid rgba(255,255,255,.2);margin:18px 0;padding-top:12px}.break-row{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:5px 0;color:#E8EAF0}.budget-result .btn{border-color:#F8F4EC;color:#F8F4EC}.budget-result .btn:hover{background:rgba(255,255,255,.1)}
+@media(max-width:800px){.budget-layout{grid-template-columns:1fr}.budget-result{position:static}}
+@media(max-width:560px){.rank-list,.budget-fields{grid-template-columns:1fr}}
+
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-photo{min-height:300px}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.section-head{display:block}.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}}
+@media(max-width:560px){.grid,.rec-grid{grid-template-columns:1fr}.wrap{padding:0 16px}.hero{gap:22px}.hero-photo{min-height:250px}.section{padding:48px 0}.navlinks a{font-size:12px}}
+ .hero-photo img{position:absolute;inset:0}
+.album{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px;margin:18px 0}
+.album a{flex:0 0 min(65vw,245px);scroll-snap-align:start}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;margin-bottom:5px}
+.card-img img[src="images/2.jpg"]{object-position:50% 62%}
+.card-img img[src="images/7.jpg"]{object-position:50% 72%}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <nav class="nav">
+    <a class="brand" href="#">THE COPENHAGEN GUIDE</a>
+    <div class="navlinks">
+      <a href="#start">INTRO</a><a href="#cope">COPENHAGEN</a><a href="#food">FOOD</a><a href="#budget">BUDGET</a><a href="#study">DIS & STUDENT LIFE</a><a href="#travel">TRAVEL</a><a href="#funding">FUNDING</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero" id="start">
+    <div>
+      <div class="eyebrow">Experiences at DIS Copenhagen</div>
+      <h1>Guide to <br><em>abroad</em>.</h1>
+      <p class="lede">An honest, practical guide to studying, living, eating, and exploring Copenhagen — from one student to the next.</p>
+      <p>For the things you can plan, the things you can't, and all the little discoveries in between.</p>
+      <div class="hero-actions"><a class="btn" href="#cope">Explore the guide</a><a class="btn secondary" href="#funding">Plan your semester</a></div>
+    </div>
+    <div class="hero-photo">
+      <img src="images/0.jpg" alt="Copenhagen">
+    </div>    
+  </section>
+
+  <section class="section" id="cope">
+    <div class="section-head"><div><div class="eyebrow">01 / Getting settled</div><h2>Your Copenhagen starter pack</h2></div><p>The practical things I wish I had known before arriving...</p></div>
+    <div class="grid">
+      <article class="card"><div class="card-img"><img src="images/1.jpg" alt="Public transportation"></div><div class="card-body"><span class="tag">Transit</span><h3>Public transportation</h3><p>Check exactly which zones your DIS transit pass covers and when it becomes valid. Airport trips may require additional zones or a separate ticket. Use the current official transit app and check before boarding.</p></div></article>
+      <article class="card">
+        <div class="card-img">
+          <img src="images/2.jpg" alt="Friends in front of a palace">
+        </div>
+
+        <div class="card-body">
+          <span class="tag">Community</span>
+          <h3>Finding your people</h3>
+          <p>It can feel intimidating at first, but most people are also hoping to make friends. Try DIS events, affinity-group mixers, dorm events, volunteering, and saying yes to introductions.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img">
+          <img src="images/3.jpg" alt="Groceries laid out on the kitchen counter">
+        </div>
+        <div class="card-body">
+          <span class="tag">Budgeting</span>
+          <h3>Make your money stretch</h3>
+          <p>Eating out adds up quickly. I made my grocery stipend last longer by meal-prepping and keeping easy staples like rice and pasta around. Check which stores and purchases your current stipend covers.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img src="images/4.jpg" alt="Packing essentials">
+        </div>
+        <div class="card-body">
+          <span class="tag">Packing</span>
+          <h3>Pack for the weather</h3>
+          <p>A waterproof shell, warm layers, gloves, and comfortable shoes were more useful than lots of summer clothes. Bring the right plug adapters, and check appliance voltage before packing hair tools.</p>
+        </div>
+      </article>
+    <div class="split">
+      <div class="panel"><h3>Places to find community</h3><ul class="clean"><li><strong>Studenterhuset:</strong> You can volunteer by doing things such as being a barista and bartender. Check its website for current volunteer opportunities.</li><li><strong>DIS events:</strong> Look out for Students of Color affinity events, mixers, and dorm-specific activities.</li><li><strong>Make introductions:</strong> Don't be a stranger and don't be afriad to meet someone new.</li></ul></div>
+      <div class="panel sage"><h3>Small things that made a difference</h3><ul class="clean"><li>Set up a travel-friendly payment option before leaving, if possible; compare foreign transaction and ATM fees.</li><li>Unlock your phone before departure and check your international SIM/eSIM options.</li><li>Download the Copenhagen transit app before you need it.</li><li>Take the DIS campus tour so you know where your classes are.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="places">
+    <div class="section-head"><div><div class="eyebrow">02 / Explore the city</div><h2>Places worth wandering to</h2></div><p>Mix the iconic Copenhagen stops with neighborhood walks, green spaces, museums, and places you stumble upon.</p></div>
+    <div class="toolbar"><input id="placeSearch" placeholder="Search places…" aria-label="Search places"><select id="placeType" aria-label="Filter places"><option value="all">All categories</option><option>Museums & sights</option><option>Nature & outdoors</option><option>Activities</option><option>Day trips</option></select></div>
+    <div class="album" id="cityPhotos" aria-label="Copenhagen photos" hidden></div>
+    <div class="rec-grid" id="placeList"></div>
+  </section>
+
+  <section class="section" id="food">
+    <div class="section-head"><div><div class="eyebrow">03 / Eat your way around</div><h2>The Copenhagen food diary</h2></div><p>Food is one of my favorite ways to understand a place. These are personal notes, not objective rankings — tastes, budgets, and menus change.</p></div>
+    <div class="beli">
+      <div class="eyebrow" style="color:#E7B9A8">Food as cultural immersion</div>
+      <h2>My Copenhagen food rankings</h2>
+      <p>One way I made sense of Copenhagen was through its food: trying local favorites, finding comfort food, and exploring cuisines from all over the world. These are my personal Beli-style ratings, not objective reviews.</p>
+      <div class="toolbar"><input id="foodSearch" placeholder="Search my food list…" aria-label="Search food rankings"><select id="foodFilter" aria-label="Filter food list"><option value="all">Top rankings + mentions</option><option value="ranked">Ranked list</option><option value="mentions">Honorable mentions</option></select></div>
+      <div class="rank-list" id="rankList"></div>
+      <p class="small" style="color:#D8E0EA;margin-top:15px">These are your 20 personal ratings, in the order you provided. Add your Beli profile link when you’re ready.</p>
+    </div>
+    <div class="panel" style="margin-top:18px"><h3>What I want to share through food</h3><div class="grid" style="grid-template-columns:repeat(3,1fr)"><div><span class="tag">Culture</span><p>Trying Danish staples and learning the stories behind dishes.</p></div><div><span class="tag">Connection</span><p>Finding familiar comfort food and exploring Copenhagen’s international food scene.</p></div><div><span class="tag">Honesty</span><p>Sharing what I ordered, what it cost, and whether I’d go back.</p></div></div><p class="small">Ratings and recommendations are personal snapshots. Check current menus, prices, opening hours, and dietary information before visiting.</p></div>
+  </section>
+
+  <section class="section" id="budget">
+    <div class="section-head"><div><div class="eyebrow">04 / Plan your money</div><h2>A semester budget calculator</h2></div><p>Build a rough estimate in Danish kroner (DKK). Enter your own numbers—this is a planning tool, not a statement of DIS costs or typical student spending.</p></div>
+    <div class="budget-layout">
+      <div class="panel">
+        <div class="budget-fields">
+          <label>Length of stay (months)<input type="number" id="months" min="1" max="12" value="4"></label>
+          <label>Example rate (DKK per 1 USD)<input type="number" id="rate" min="0.01" step="0.01" value="6.50"></label>
+          <label>Groceries per month (DKK)<input type="number" id="groceries" min="0" value="1800"></label>
+          <label>Eating out / coffee per month (DKK)<input type="number" id="eating" min="0" value="1600"></label>
+          <label>Local transportation per month (DKK)<input type="number" id="transport" min="0" value="300"></label>
+          <label>Phone / subscriptions per month (DKK)<input type="number" id="phone" min="0" value="150"></label>
+          <label>Activities / shopping per month (DKK)<input type="number" id="activities" min="0" value="700"></label>
+          <label>Travel outside Copenhagen (total DKK)<input type="number" id="travelCost" min="0" value="3500"></label>
+          <label>Arrival / setup costs (total DKK)<input type="number" id="setup" min="0" value="1000"></label>
+          <label>Emergency cushion (total DKK)<input type="number" id="cushion" min="0" value="1500"></label>
+        </div>
+        <p class="small">Edit every field to match your situation. Housing, tuition, airfare, and program fees are not included—add them separately if you want a full cost-of-attendance estimate.</p>
+      </div>
+      <div class="budget-result">
+        <div class="eyebrow" style="color:#E7B9A8">Your estimated semester total</div>
+        <div class="budget-total" id="budgetTotal">— DKK</div>
+        <p id="budgetMonthly">— DKK per month for day-to-day spending</p>
+        <div class="budget-breakdown" id="budgetBreakdown"></div>
+        <button class="btn secondary" type="button" id="resetBudget">Reset example numbers</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="study">
+    <div class="section-head"><div><div class="eyebrow">04 / Student life</div><h2>Study spots & DIS life</h2></div><p>Studying abroad is still studying. Finding a routine and a place where you can focus makes a big difference.</p></div>
+    <div class="grid">
+      <article class="card"><div class="card-img"><img src="images/5.jpg" alt="Royal Danish Library"></div><div class="card-body"><span class="tag">Quiet study</span><h3>Royal Danish Library</h3><p>My go-to for quiet study rooms. It can get busy during finals and weekends, so have a backup.</p></div></article>
+      <article class="card"><div class="card-img"><img src="images/6.jpg" alt="Paludan Bog & Living Room"></div><div class="card-body"><span class="tag">Cafe study</span><h3>Paludan Bog & Living Room</h3><p>Cozy options near DIS when you want a change of scenery. Be considerate of cafe expectations and busy periods.</p></div></article>
+      <article class="card"><div class="card-img"><img src="images/7.jpg" alt="DIS Student Hub"></div><div class="card-body"><span class="tag">DIS campus</span><h3>Student Hub</h3><p>Convenient for a quick work session and running into classmates. Sometimes seeing everyone you know is part of the experience.</p></div></article>
+    </div>
+    <div class="split" style="margin-top:18px">
+      <div class="panel"><h3>What your DIS semester may look like</h3><ul class="clean"><li><strong>Classes:</strong> Choose courses that fit your interests and degree requirements; compare syllabi and workload before committing.</li><li><strong>Field studies & study tours:</strong> Some courses may include learning outside the classroom or course-related travel. Check the details for your specific courses.</li><li><strong>Housing & daily life:</strong> Your housing setup shapes your commute, grocery routine, and social life. Review what is provided and what you need to bring.</li><li><strong>Community:</strong> DIS events, affinity groups, dorm activities, volunteering, and host-family opportunities can help you meet people beyond your classes.</li><li><strong>Student support:</strong> Find out where to go for advising, accessibility accommodations, health, and wellbeing support before you need it.</li></ul></div>
+      <div class="panel sage"><h3>A simple before-you-go checklist</h3><ul class="clean"><li>Confirm how each course will transfer to your home college and major.</li><li>Check course prerequisites, assessment style, and any required field-study costs.</li><li>Read the current housing guide and confirm what is included.</li><li>Save the current DIS contact and student-support information.</li><li>Ask about current transit, grocery, bike-rental, and student discounts rather than relying on old posts.</li><li>Give yourself time to settle in. You do not have to travel every weekend to have a meaningful semester.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="travel">
+    <div class="section-head"><div><div class="eyebrow">05 / Beyond Copenhagen</div><h2>Travel, but leave room to live</h2></div><p>I loved traveling, but I was also glad I gave myself time to settle into Copenhagen before filling every weekend.</p></div>
+    <div class="split">
+      <div class="panel"><h3>My travel notes</h3><ul class="clean"><li>Space out trips. Back-to-back weekends can catch up with you academically and physically.</li><li>Leave a little breathing room before Monday classes. A Sunday afternoon return was much kinder than a late-night arrival.</li><li>Choose destinations based on budget, interests, weather, and the time you have.</li><li>Compare baggage rules and book directly with airlines where practical; understand the risks of third-party booking sites.</li><li>Check current entry, residence, and travel rules before crossing borders.</li></ul></div>
+      <div class="panel"><h3>Places I visited</h3><p>Austria · Budapest · Tromsø · Madrid · London · Bath · Italy (Rome, Vatican City, Naples, Pompeii, Florence, Milan, Lake Como) · Morocco · Amsterdam · Belgium · Paris · Porto</p>
+        <h3 style="margin-top:20px">My DIS study tours</h3>
+        <p><strong>Short study tour</strong> · Aarhus<br><strong>Long study tour</strong> · London</p>
+        <h3 style="margin-top:20px">Still on my wishlist</h3><p>Iceland · The Swiss and Italian Alps · Mallorca · Croatia</p></div>
+    </div>
+    <div class="album" id="travelPhotos" aria-label="Travel photos" hidden></div>
+  </section>
+
+  <section class="section" id="funding">
+    <div class="section-head"><div><div class="eyebrow">06 / Make it possible</div><h2>Study abroad is for you, too.</h2></div><p>You don't need to come from a family that has traveled internationally to study abroad. Start by asking questions and finding people who can help.</p></div>
+    <div class="split">
+      <div class="panel sage"><h3>Funding & planning starting points</h3><ul class="clean"><li><a href="https://www.gilmanscholarship.org/" target="_blank" rel="noopener">Gilman Scholarship</a> — check current eligibility, deadlines, and application requirements.</li><li><a href="https://www.disabroad.org/" target="_blank" rel="noopener">DIS Study Abroad</a> — program, course, housing, and student-life information.</li><li>Your home institution's study abroad office — ask about program costs, aid portability, and scholarships.</li><li>Your financial aid office — ask how existing aid applies and whether additional funding is available.</li></ul></div>
+      <div class="panel"><h3>Questions I wish I'd asked sooner</h3><ul class="clean"><li>What costs are included, and what costs are not?</li><li>Can my financial aid apply to the program?</li><li>Are there scholarships specifically for my background or field?</li><li>What happens if I need extra support while abroad?</li><li>How will courses transfer back to my major?</li><li>Who can I talk to who has done this before?</li></ul></div>
+    </div>
+    <div class="callout"><strong>A note from your sister:</strong> It is okay to be nervous, to miss home, to have a quiet weekend, or to need help. Studying abroad doesn't have to look like someone else's highlight reel to be worthwhile.</div>
+  </section>
+
+  <section class="section" id="checklist">
+    <div class="section-head"><div><div class="eyebrow">07 / Your next steps</div><h2>A little less overwhelming</h2></div><p>Use this checklist as a starting point. Check items off as you go — your progress stays in this browser while the page remains available.</p></div>
+    <div class="panel checklist">
+      <div class="progress"><span id="progressBar"></span></div><p class="small" id="progressText">0 of 10 completed</p>
+      <div id="tasks"></div>
+    </div>
+  </section>
+
+  <p class="disclaimer">A note on accuracy: This guide reflects one student's experience during a particular semester. Discounts, transit zones, prices, memberships, opening hours, program offerings, and visa/residence rules can change. Verify current details with DIS, official providers, and relevant authorities before making plans. Personal opinions are labeled as such. Private phone numbers and personal contact details have intentionally been left out; use public, current contact channels instead.</p>
+</div>
+</main>
+<footer><div class="wrap footer-inner"><div><div class="eyebrow" style="color:#E7B9A8">Made with love & a little homesickness</div><h2 style="color:white;margin-top:8px">See you in Copenhagen.</h2><p style="color:#D8E0EA">A student-made guide for the next person wondering if studying abroad is possible.</p></div><div><p><strong>The Copenhagen Field Guide</strong></p><p class="small" style="color:#D8E0EA">A Gilman Scholarship Follow-on Service Project</p><a href="#start">Back to top ↑</a></div></div></footer>
+
+<script>
+const places = [
+["Tivoli Gardens","Museums & sights","A classic Copenhagen amusement park. Go at least once, even if you don't plan to ride everything. Seasonal openings and event schedules vary."],
+["Christiania","Museums & sights","An alternative neighborhood with art, trails, and a distinct history. Be respectful of local rules and photography restrictions."],
+["Nyhavn","Museums & sights","The colorful waterfront that is iconic for a reason. Explore the surrounding streets, too."],
+["Round Tower","Museums & sights","A historic tower with a lovely city view."],
+["Amalienborg","Museums & sights","The royal residence. Check visitor access and any guard ceremony schedule."],
+["King's Garden & Rosenborg Castle","Museums & sights","A beautiful garden and castle. Check ticketing and reservation requirements before visiting."],
+["Christiansborg Palace","Museums & sights","A landmark with royal, political, and historical spaces to explore."],
+["Designmuseum Danmark","Museums & sights","A great stop if you're interested in Danish design and everyday objects."],
+["Louisiana Museum of Modern Art","Day trips","A personal must-do: the art, architecture, and waterfront grounds make the trip worthwhile."],
+["Frederiksborg Castle","Day trips","A castle museum with an impressive setting and lake views."],
+["Kronborg Castle, Helsingør","Day trips","The castle associated with Hamlet, in the coastal town of Helsingør."],
+["Møns Klint","Day trips","Dramatic chalk cliffs and nature. Plan transport and check conditions before going."],
+["Amager Strandpark","Nature & outdoors","Beach paths, fresh air, and swimming areas when conditions allow."],
+["Islands Brygge Harbour Bath","Nature & outdoors","A popular city swimming spot. Follow posted water-quality and safety notices."],
+["Ørstedsparken","Nature & outdoors","A peaceful central park for a sunny lunch break."],
+["Assistens Cemetery","Nature & outdoors","A leafy Nørrebro green space. Be respectful that it is also a burial place."],
+["Amager Nature Park","Nature & outdoors","A surprising stretch of open nature and trails close to the city."],
+["GoBoat canals","Activities","Rent a small electric boat with a group. Check current rules, capacity, and booking availability."],
+["Bastard Café","Activities","A board-game café — a good rainy-day group activity."]
+];
+const foods = [
+["Juno the Bakery","Bakery","My cardamom-bun conversion story. A favorite, but expect popularity and check current hours."],
+["Alice Bakery","Bakery","A neighborhood bakery in Amagerbro from my notes."],
+["Andersen Bakery","Bakery","Japanese-inspired pastries and a convenient stop near Islands Brygge."],
+["Kismet","Breakfast","One of my favorite Danish breakfast plates."],
+["Mad & Kaffe","Breakfast","A popular brunch option with multiple locations."],
+["Ø12","Breakfast","A more familiar brunch-style menu; check locations and reservations."],
+["Paludan Bog Café","Cafe / study","A book-lined café near DIS that works for a meal or a study break."],
+["Living Room Café","Cafe / study","A cozy den-like café atmosphere."],
+["Mokkariet","Cafe / study","One of my favorite coffee stops in Nørrebro; a bit of a trek from central DIS."],
+["Coffee Collective","Cafe","A specialty coffee option with several locations."],
+["Reffen","Food market","Outdoor food stalls and a waterfront setting; seasonal opening dates matter."],
+["Broens Street Food","Food market","A convenient street-food stop near the harbor."],
+["Torvehallerne","Food market","Covered market halls with lots of different food options."],
+["Come Rice Kitchen","Asian","Onigiri with creative flavor combinations."],
+["Fabro","Italian","A small-menu pasta spot; waits can be long."],
+["Gasoline Grill","Burgers","A well-known Copenhagen burger stop."],
+["Worker's Museum café","Danish food","A fun way to try traditional smørrebrød and sides."]
+];
+
+
+const rankedFoods = [
+  ["Ouri",9.8],["Bosnian Fiskbar",9.8],["Delphine",9.8],["Stk Peders Bakery",9.8],["Sinne Gas",9.8],
+  ["Stoker Vesterbro",9.6],["Hidden Domain",9.5],["Saji",9.5],["Andersen Maillard",7.5],["Juno",9.5],
+  ["Kismet",9.4],["Sakura",9.4],["Hijabs Sanchez",9.3],["Palazzo Diner",9.3],["Kopan",9.3],
+  ["Beast",9.3],["Leo’s Pizza",9.2],["Sing Tehus",9.0],["Poulette",8.9],["La Fountain",8.8]
+];
+const honorableMentions = ["Seks","Studio x Kitchen","Sanku","Atelier September","The Pie Company","Prolog Coffee","Coffee Collective","Come","Mad & Kaffe","Slagter Lund","Gasoline Grill","Studenterhuset"];
+function renderFoodRankings(){
+ const q=document.getElementById('foodSearch').value.trim().toLowerCase();
+ const filter=document.getElementById('foodFilter').value;
+ const ranked=rankedFoods.map(([name,score],i)=>({name,score,rank:i+1,type:'ranked'}));
+ const mentions=honorableMentions.map(name=>({name,type:'mention'}));
+ const items=[...(filter==='mentions'?[]:ranked),...(filter==='ranked'?[]:mentions)].filter(x=>x.name.toLowerCase().includes(q));
+ document.getElementById('rankList').innerHTML=items.length?items.map(x=>`<div class="rank-item ${x.type==='mention'?'mention':''}">${x.type==='ranked'?`<span class="rank-number">#${String(x.rank).padStart(2,'0')}</span>`:'<span class="rank-number">♡</span>'}<span class="rank-name">${x.name}</span>${x.type==='ranked'?`<span class="score">${x.score.toFixed(1)} / 10</span>`:'<span class="small" style="color:#D8E0EA">Honorable mention</span>'}</div>`).join(''):'<p>No places match that search.</p>';
+}
+document.getElementById('foodSearch').addEventListener('input',renderFoodRankings);
+document.getElementById('foodFilter').addEventListener('change',renderFoodRankings);
+renderFoodRankings();
+const budgetDefaults={rate:6.5,months:4,groceries:1800,eating:1600,transport:300,phone:150,activities:700,travelCost:3500,setup:1000,cushion:1500};
+const formatAmount=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+function updateBudget(){
+ const v={};Object.keys(budgetDefaults).forEach(k=>v[k]=Math.max(0,Number(document.getElementById(k).value)||0));
+ const money=n=>formatAmount.format(n)+' DKK'+(v.rate>0?' (≈ '+formatAmount.format(n/v.rate)+' USD)':'');
+ const monthly=v.groceries+v.eating+v.transport+v.phone+v.activities;
+ const fixed=v.travelCost+v.setup+v.cushion;
+ const total=monthly*v.months+fixed;
+ document.getElementById('budgetTotal').textContent=money(total);
+ document.getElementById('budgetMonthly').textContent=money(monthly)+' per month for day-to-day spending';
+ const rows=[[`Day-to-day spending (${v.months} months)`,monthly*v.months],['Travel outside Copenhagen',v.travelCost],['Arrival / setup',v.setup],['Emergency cushion',v.cushion]];
+ document.getElementById('budgetBreakdown').innerHTML=rows.map(([label,value])=>`<div class="break-row"><span>${label}</span><strong>${money(value)}</strong></div>`).join('');
+}
+Object.keys(budgetDefaults).forEach(k=>document.getElementById(k).addEventListener('input',updateBudget));
+document.getElementById('resetBudget').addEventListener('click',()=>{Object.entries(budgetDefaults).forEach(([k,v])=>document.getElementById(k).value=v);updateBudget();});
+updateBudget();
+
+function renderCards(data, target, kind){
+ const el=document.getElementById(target);
+ el.innerHTML=data.map(([name,cat,desc])=>`<article class="rec" ${kind==='places'?`data-type="${cat}"`:''}><div class="rec-top"><h3>${name}</h3><span class="tag">${cat||'Trip'}</span></div><p>${desc}</p></article>`).join('');
+}
+renderCards(places,'placeList','places');renderCards(foods,'foodList','food');
+function filterPlaces(){
+ const q=document.getElementById('placeSearch').value.toLowerCase(), t=document.getElementById('placeType').value;
+ document.querySelectorAll('#placeList .rec').forEach(card=>{
+  card.style.display=(card.innerText.toLowerCase().includes(q)&&(t==='all'||card.dataset.type===t))?'':'none';
+ });
+}
+document.getElementById('placeSearch').addEventListener('input',filterPlaces);
+document.getElementById('placeType').addEventListener('change',filterPlaces);
+const taskNames=["Research programs and compare academic fit","Meet with my home-campus study abroad advisor","Ask how financial aid applies to studying abroad","Research Gilman and other scholarship opportunities","Check course requirements and credit transfer","Review housing, health, and accessibility information","Make a realistic budget for daily life and travel","Check passport, visa, and residence requirements","Plan phone, banking, transit, and arrival logistics","Connect with a student who has studied abroad"];
+const tasks=document.getElementById('tasks');
+tasks.innerHTML=taskNames.map((t,i)=>`<label><input type="checkbox" class="task"><span>${t}</span></label>`).join('');
+function updateProgress(){const boxes=[...document.querySelectorAll('.task')],done=boxes.filter(x=>x.checked).length;document.getElementById('progressBar').style.width=(done/boxes.length*100)+'%';document.getElementById('progressText').textContent=`${done} of ${boxes.length} completed`;}
+document.querySelectorAll('.task').forEach(x=>x.addEventListener('change',updateProgress));
+</script>
+<script>
+function fillAlbum(id, start, captions) {
+  const album = document.getElementById(id);
+  album.style.display = 'none';
+  captions.forEach((caption, index) => {
+    const photo = new Image();
+    const link = document.createElement('a');
+    link.hidden = true;
+    photo.onload = () => {
+      link.hidden = album.hidden = false;
+      album.style.display = 'flex';
+    };
+    photo.alt = caption + ' photo ' + (index + 1);
+    link.href = photo.src = 'images/' + (start + index) + '.jpg';
+    link.append(photo);
+    if (id === 'travelPhotos') link.append(caption);
+    album.append(link);
+  });
+}
+fillAlbum('cityPhotos', 18, Array(14).fill('Copenhagen'));
+fillAlbum('travelPhotos', 8, ['Vienna','Vienna','Budapest','Tromsø','Tromsø','Porto','Porto','Porto','Morocco','Amsterdam']);
+</script>
+</body>
+</html>
